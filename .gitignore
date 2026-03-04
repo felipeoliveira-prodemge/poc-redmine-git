@@ -1,0 +1,6 @@
+.env
+logs/
+outputs/
+data/state/mapping.json
+__pycache__/
+*.pyc
